@@ -516,6 +516,7 @@ module.exports = {
       '*://shannoncoldalready.com/e/*',
       '*://susanexpectcare.com/e/*',
       '*://caseyseemavoid.com/e/*',
+      '*://juliaeachsomeone.com/e/*',
       // auto-voe-replace-dont-remove
     ],
   },
